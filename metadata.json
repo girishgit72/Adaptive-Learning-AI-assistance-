@@ -1,0 +1,6 @@
+{
+  "name": "Automobile & Python Adaptive AI Learning with SQL Database",
+  "description": "An adaptive learning platform covering Automobile Systems and Python Programming with a server-side AI agent, SQL credential storage with query visualization, and an interactive 3D automobile module builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
